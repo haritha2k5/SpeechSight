@@ -1,0 +1,8 @@
+# .gitignore example
+# Ignore all contents of 'data' directory
+/data/
+# Ignore virtual environment
+/vsr_env/
+# Ignore cache and pickle files
+__pycache__/
+*.pkl
